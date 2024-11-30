@@ -13,11 +13,7 @@ import javax.swing.WindowConstants;
  * @author plbth
  */
 public class Signup extends javax.swing.JFrame {
-
-    /**
-     * Creates new form Signup
-     */
-    
+ 
     private static Signup instance;
     Connection con = null;
     PreparedStatement pst = null;

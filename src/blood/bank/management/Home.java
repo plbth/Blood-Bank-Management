@@ -18,7 +18,6 @@ public class Home extends javax.swing.JFrame {
     public Home() {
         initComponents();
         
-        
         setLocationRelativeTo(null);
         setExtendedState(JFrame.MAXIMIZED_BOTH);
         setResizable(false);
@@ -37,8 +36,6 @@ public class Home extends javax.swing.JFrame {
         jPanel1 = new javax.swing.JPanel();
         jMenuBar1 = new javax.swing.JMenuBar();
         menuAddDonor = new javax.swing.JMenu();
-        menuItemAddDonor = new javax.swing.JMenuItem();
-        menuItemUpdateDetails = new javax.swing.JMenuItem();
         menuSearchDonor = new javax.swing.JMenu();
         menuCheckIventory = new javax.swing.JMenu();
         menuExit = new javax.swing.JMenu();
@@ -63,30 +60,20 @@ public class Home extends javax.swing.JFrame {
         );
         jPanel1Layout.setVerticalGroup(
             jPanel1Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
-            .addGap(0, 993, Short.MAX_VALUE)
+            .addGap(0, 980, Short.MAX_VALUE)
         );
 
-        menuAddDonor.setText("Donor");
+        menuAddDonor.setIcon(new javax.swing.ImageIcon(getClass().getResource("/Icon/AddDonor.png"))); // NOI18N
+        menuAddDonor.setText("Add Donor");
         menuAddDonor.setFont(new java.awt.Font("Segoe UI", 1, 14)); // NOI18N
-
-        menuItemAddDonor.setText("Add Donor");
-        menuItemAddDonor.addActionListener(new java.awt.event.ActionListener() {
-            public void actionPerformed(java.awt.event.ActionEvent evt) {
-                menuItemAddDonorActionPerformed(evt);
+        menuAddDonor.addMouseListener(new java.awt.event.MouseAdapter() {
+            public void mouseClicked(java.awt.event.MouseEvent evt) {
+                menuAddDonorMouseClicked(evt);
             }
         });
-        menuAddDonor.add(menuItemAddDonor);
-
-        menuItemUpdateDetails.setText("Update Donor Details");
-        menuItemUpdateDetails.addActionListener(new java.awt.event.ActionListener() {
-            public void actionPerformed(java.awt.event.ActionEvent evt) {
-                menuItemUpdateDetailsActionPerformed(evt);
-            }
-        });
-        menuAddDonor.add(menuItemUpdateDetails);
-
         jMenuBar1.add(menuAddDonor);
 
+        menuSearchDonor.setIcon(new javax.swing.ImageIcon(getClass().getResource("/Icon/Search.png"))); // NOI18N
         menuSearchDonor.setText("Search Donor");
         menuSearchDonor.setFont(new java.awt.Font("Segoe UI", 1, 14)); // NOI18N
         menuSearchDonor.addMouseListener(new java.awt.event.MouseAdapter() {
@@ -101,6 +88,7 @@ public class Home extends javax.swing.JFrame {
         });
         jMenuBar1.add(menuSearchDonor);
 
+        menuCheckIventory.setIcon(new javax.swing.ImageIcon(getClass().getResource("/Icon/Inventory.png"))); // NOI18N
         menuCheckIventory.setText("Check iventory");
         menuCheckIventory.setFont(new java.awt.Font("Segoe UI", 1, 14)); // NOI18N
         menuCheckIventory.addMouseListener(new java.awt.event.MouseAdapter() {
@@ -178,17 +166,9 @@ public class Home extends javax.swing.JFrame {
         }
     }//GEN-LAST:event_jMenuItem2ActionPerformed
 
-    private void menuItemAddDonorActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_menuItemAddDonorActionPerformed
-        new addDonor().setVisible(true);
-    }//GEN-LAST:event_menuItemAddDonorActionPerformed
-
     private void menuSearchDonorActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_menuSearchDonorActionPerformed
         
     }//GEN-LAST:event_menuSearchDonorActionPerformed
-
-    private void menuItemUpdateDetailsActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_menuItemUpdateDetailsActionPerformed
-        new updateDonorDetails().setVisible(true);
-    }//GEN-LAST:event_menuItemUpdateDetailsActionPerformed
 
     private void menuSearchDonorMouseClicked(java.awt.event.MouseEvent evt) {//GEN-FIRST:event_menuSearchDonorMouseClicked
         new searchBloodType().setVisible(true);
@@ -197,6 +177,10 @@ public class Home extends javax.swing.JFrame {
     private void menuCheckIventoryMouseClicked(java.awt.event.MouseEvent evt) {//GEN-FIRST:event_menuCheckIventoryMouseClicked
         new InventoryDetails().setVisible(true);
     }//GEN-LAST:event_menuCheckIventoryMouseClicked
+
+    private void menuAddDonorMouseClicked(java.awt.event.MouseEvent evt) {//GEN-FIRST:event_menuAddDonorMouseClicked
+        new addDonor().setVisible(true);
+    }//GEN-LAST:event_menuAddDonorMouseClicked
 
     /**
      * @param args the command line arguments
@@ -243,8 +227,6 @@ public class Home extends javax.swing.JFrame {
     private javax.swing.JMenu menuAddDonor;
     private javax.swing.JMenu menuCheckIventory;
     private javax.swing.JMenu menuExit;
-    private javax.swing.JMenuItem menuItemAddDonor;
-    private javax.swing.JMenuItem menuItemUpdateDetails;
     private javax.swing.JMenu menuSearchDonor;
     // End of variables declaration//GEN-END:variables
 }
