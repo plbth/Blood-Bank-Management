@@ -185,13 +185,15 @@ public class Login extends javax.swing.JFrame {
     }//GEN-LAST:event_passBoxActionPerformed
 
     private void btnLogin1ActionPerformed(java.awt.event.ActionEvent evt) {                                          
-        String LoginSQL = "Select * from [User] where username = ? and password = ?";
+        String LoginSQL = "Select * from [User] where Username = ? and Password = ?";
         try {
+            String username = txtUsername.getText();
+            String password = new String(passBox.getPassword() );
             con = ConnectSQL.ConnectDB();
             
             pst = con.prepareStatement(LoginSQL);
-            pst.setString(1, txtUsername.getText());
-            pst.setString(2, new String(passBox.getPassword() ));
+            pst.setString(1, username);
+            pst.setString(2, password);
             
             rs = pst.executeQuery();
             

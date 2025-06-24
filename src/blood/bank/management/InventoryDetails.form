@@ -107,7 +107,7 @@
                       <Component id="btnClose" min="-2" pref="38" max="-2" attributes="0"/>
                       <Component id="btnPrint" alignment="0" min="-2" pref="38" max="-2" attributes="0"/>
                   </Group>
-                  <EmptySpace pref="23" max="32767" attributes="0"/>
+                  <EmptySpace pref="20" max="32767" attributes="0"/>
               </Group>
           </Group>
         </DimensionLayout>
@@ -121,7 +121,7 @@
             <Property name="foreground" type="java.awt.Color" editor="org.netbeans.beaninfo.editors.ColorEditor">
               <Color blue="66" green="66" red="ff" type="rgb"/>
             </Property>
-            <Property name="text" type="java.lang.String" value="Iventory Details"/>
+            <Property name="text" type="java.lang.String" value="Inventory Details"/>
           </Properties>
         </Component>
         <Component class="javax.swing.JButton" name="btnClose">

@@ -89,7 +89,7 @@ public class Home extends javax.swing.JFrame {
         jMenuBar1.add(menuSearchDonor);
 
         menuCheckIventory.setIcon(new javax.swing.ImageIcon(getClass().getResource("/Icon/Inventory.png"))); // NOI18N
-        menuCheckIventory.setText("Check iventory");
+        menuCheckIventory.setText("Check inventory");
         menuCheckIventory.setFont(new java.awt.Font("Segoe UI", 1, 14)); // NOI18N
         menuCheckIventory.addMouseListener(new java.awt.event.MouseAdapter() {
             public void mouseClicked(java.awt.event.MouseEvent evt) {

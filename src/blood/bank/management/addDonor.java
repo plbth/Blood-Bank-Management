@@ -308,7 +308,6 @@ public class addDonor extends javax.swing.JFrame {
     }//GEN-LAST:event_txtTimesDonationActionPerformed
 
     private void lblDonorIDComponentShown(java.awt.event.ComponentEvent evt) {//GEN-FIRST:event_lblDonorIDComponentShown
-        // TODO add your handling code here:
         String findNewID = "Select max(Donor_ID) From Donor";
         try {
             con = ConnectSQL.ConnectDB();
