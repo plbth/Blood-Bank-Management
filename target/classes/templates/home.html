@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <title>Home - Blood Bank Management</title>
+    <link rel="stylesheet" th:href="@{/css/style.css}">
+</head>
+<body>
+    <div th:insert="fragments/navbar :: nav"></div>
+
+    <div class="container">
+        <h1>Welcome, <span th:text="${session.user.username}">User</span>!</h1>
+        <div class="card">
+            <h2>Dashboard</h2>
+            <p>Welcome to the Blood Bank Management System. Use the navigation bar to manage donors and inventory.</p>
+            <ul>
+                <li><a th:href="@{/donors/new}">Add New Donor</a></li>
+                <li><a th:href="@{/donors}">View Donors</a></li>
+                <li><a th:href="@{/inventory}">View Inventory</a></li>
+            </ul>
+        </div>
+    </div>
+</body>
+</html>

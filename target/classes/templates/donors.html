@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <title>Donors - Blood Bank Management</title>
+    <link rel="stylesheet" th:href="@{/css/style.css}">
+</head>
+<body>
+    <div th:insert="fragments/navbar :: nav"></div>
+
+    <div class="container">
+        <h1>Donor Management</h1>
+        <div class="card">
+            <h2>Search Donor</h2>
+            <form th:action="@{/donors/search}" method="get">
+                <input type="text" name="bloodType" placeholder="Search by Blood Type (e.g. A+)" th:value="${searchQuery}">
+                <button type="submit" class="btn">Search</button>
+            </form>
+            <br>
+            <a th:href="@{/donors/new}" class="btn">Add New Donor</a>
+
+            <table>
+                <thead>
+                    <tr>
+                        <th>ID</th>
+                        <th>Name</th>
+                        <th>Blood Type</th>
+                        <th>Contact</th>
+                        <th>Address</th>
+                        <th>Donations</th>
+                        <th>Actions</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr th:each="donor : ${donors}">
+                        <td th:text="${donor.donorId}"></td>
+                        <td th:text="${donor.name}"></td>
+                        <td th:text="${donor.bloodType}"></td>
+                        <td th:text="${donor.contactNumber}"></td>
+                        <td th:text="${donor.address}"></td>
+                        <td th:text="${donor.numberOfDonations}"></td>
+                        <td>
+                            <a th:href="@{/donors/edit/{id}(id=${donor.donorId})}">Edit</a> |
+                            <a th:href="@{/donors/delete/{id}(id=${donor.donorId})}" onclick="return confirm('Are you sure?')">Delete</a>
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </div>
+</body>
+</html>

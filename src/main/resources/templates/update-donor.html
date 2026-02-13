@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <title>Update Donor - Blood Bank Management</title>
+    <link rel="stylesheet" th:href="@{/css/style.css}">
+</head>
+<body>
+    <div th:insert="fragments/navbar :: nav"></div>
+
+    <div class="container">
+        <h1>Update Donor</h1>
+        <div class="card">
+            <form th:action="@{/donors/update/{id}(id=${donor.donorId})}" method="post" th:object="${donor}">
+                <div class="form-group">
+                    <label for="name">Name:</label>
+                    <input type="text" id="name" th:field="*{name}" required>
+                </div>
+                <div class="form-group">
+                    <label for="dob">Date of Birth:</label>
+                    <input type="date" id="dob" th:field="*{dob}" required>
+                </div>
+                <div class="form-group">
+                    <label for="gender">Gender:</label>
+                    <select id="gender" th:field="*{gender}">
+                        <option value="Male">Male</option>
+                        <option value="Female">Female</option>
+                        <option value="Other">Other</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="bloodType">Blood Type:</label>
+                    <select id="bloodType" th:field="*{bloodType}" required>
+                        <option value="A+">A+</option>
+                        <option value="A-">A-</option>
+                        <option value="B+">B+</option>
+                        <option value="B-">B-</option>
+                        <option value="AB+">AB+</option>
+                        <option value="AB-">AB-</option>
+                        <option value="O+">O+</option>
+                        <option value="O-">O-</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="contactNumber">Contact Number:</label>
+                    <input type="text" id="contactNumber" th:field="*{contactNumber}" required>
+                </div>
+                <div class="form-group">
+                    <label for="email">Email:</label>
+                    <input type="email" id="email" th:field="*{email}">
+                </div>
+                <div class="form-group">
+                    <label for="address">Address:</label>
+                    <textarea id="address" th:field="*{address}"></textarea>
+                </div>
+                <div class="form-group">
+                    <label for="numberOfDonations">Number of Donations:</label>
+                    <input type="number" id="numberOfDonations" th:field="*{numberOfDonations}" min="0">
+                </div>
+                <button type="submit" class="btn">Update Donor</button>
+            </form>
+        </div>
+    </div>
+</body>
+</html>

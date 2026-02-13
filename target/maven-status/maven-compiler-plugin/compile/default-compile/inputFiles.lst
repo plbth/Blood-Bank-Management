@@ -1,0 +1,14 @@
+/app/src/main/java/com/bloodbank/management/entity/Donor.java
+/app/src/main/java/com/bloodbank/management/entity/Inventory.java
+/app/src/main/java/com/bloodbank/management/repository/UserRepository.java
+/app/src/main/java/com/bloodbank/management/controller/InventoryController.java
+/app/src/main/java/com/bloodbank/management/repository/DonorRepository.java
+/app/src/main/java/com/bloodbank/management/service/DonorService.java
+/app/src/main/java/com/bloodbank/management/entity/User.java
+/app/src/main/java/com/bloodbank/management/controller/UserController.java
+/app/src/main/java/com/bloodbank/management/controller/DonorController.java
+/app/src/main/java/com/bloodbank/management/service/InventoryService.java
+/app/src/main/java/com/bloodbank/management/service/UserService.java
+/app/src/main/java/com/bloodbank/management/repository/InventoryRepository.java
+/app/src/main/java/com/bloodbank/management/controller/MainController.java
+/app/src/main/java/com/bloodbank/management/BloodBankManagementApplication.java

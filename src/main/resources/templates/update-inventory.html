@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <title>Update Inventory - Blood Bank Management</title>
+    <link rel="stylesheet" th:href="@{/css/style.css}">
+</head>
+<body>
+    <div th:insert="fragments/navbar :: nav"></div>
+
+    <div class="container">
+        <h1>Update Stock</h1>
+        <div class="card">
+            <form th:action="@{/inventory/update/{id}(id=${inventory.inventoryId})}" method="post" th:object="${inventory}">
+                <div class="form-group">
+                    <label for="bloodType">Blood Type:</label>
+                    <input type="text" id="bloodType" th:field="*{bloodType}" readonly>
+                </div>
+                <div class="form-group">
+                    <label for="quantity">Quantity:</label>
+                    <input type="number" id="quantity" th:field="*{quantity}" min="0" required>
+                </div>
+                <button type="submit" class="btn">Update Stock</button>
+            </form>
+        </div>
+    </div>
+</body>
+</html>
