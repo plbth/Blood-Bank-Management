@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <title>Add Inventory - Blood Bank Management</title>
+    <link rel="stylesheet" th:href="@{/css/style.css}">
+</head>
+<body>
+    <div th:insert="fragments/navbar :: nav"></div>
+
+    <div class="container">
+        <h1>Add New Stock</h1>
+        <div class="card">
+            <form th:action="@{/inventory/save}" method="post" th:object="${inventory}">
+                <div class="form-group">
+                    <label for="bloodType">Blood Type:</label>
+                    <select id="bloodType" th:field="*{bloodType}" required>
+                        <option value="A+">A+</option>
+                        <option value="A-">A-</option>
+                        <option value="B+">B+</option>
+                        <option value="B-">B-</option>
+                        <option value="AB+">AB+</option>
+                        <option value="AB-">AB-</option>
+                        <option value="O+">O+</option>
+                        <option value="O-">O-</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="quantity">Quantity:</label>
+                    <input type="number" id="quantity" th:field="*{quantity}" min="0" required>
+                </div>
+                <button type="submit" class="btn">Save Stock</button>
+            </form>
+        </div>
+    </div>
+</body>
+</html>
